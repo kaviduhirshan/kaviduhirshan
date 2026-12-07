@@ -1,15 +1,31 @@
-# Hi there, I'm Kavidu Hirushan 👋
+# Hi, I'm Kavidu Hirushan! 👋
 
-Aspiring **Network Engineer** & undergraduate student exploring **Computer Networking**, **Network Security**, and **Cloud Infrastructure**.
+I am a passionate undergraduate student driven by a strong curiosity for **Computer Networking**, **Cloud Infrastructure**, and **Web Technologies**. My journey involves building hands-on network simulations, exploring network security, and developing practical software solutions.
 
-### 🚀 Current Focus & Learning
-- Completed **Getting Started with Cisco Packet Tracer** via [Cisco Networking Academy (NetAcad)](https://www.netacad.com/)
-- Aiming to grow my career in **Computer Networking** through hands-on labs, routing & switching practice, and industry certifications
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaviduhirshan&show_icons=true&theme=tokyonight&hide_border=true" alt="Kavidu's GitHub Stats" />
+</p>
 
-### 🛠️ Core Interests & Tools
-- **Networking:** Cisco Packet Tracer, IP Addressing & Subnetting, Network Topologies
-- **Tech & Development:** Linux, Python, Java, MySQL, Web Development
+### 🚀 About Me
+
+- 🎓 Currently pursuing my undergraduate studies in Computing & Information Systems
+- 🌐 Completed **Getting Started with Cisco Packet Tracer** via [Cisco Networking Academy (NetAcad)](https://www.netacad.com/)
+- 🛡️ Focused on growing my career in **Computer Networking**, routing & switching, and network security
+- 💻 Experienced in building web applications alongside networking fundamentals
+
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,python,java,mysql,html,css,js,ts,git,github" alt="Tech Stack" />
+</p>
+
+### 🌱 Currently Exploring
+
+- **Computer Networking & Cisco Packet Tracer**
+  - Designing network topologies, configuring IP addressing, subnetting, and practicing core routing & switching concepts.
+- **Cloud & Network Security**
+  - Exploring cloud networking fundamentals and securing modern network infrastructures.
 
 ### 🔗 Connect With Me
 
-[![LinkedIn](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0A66C2&vCenter=true&width=435&height=35&lines=%3E_+Connect+with+Kavidu_hirushan+on+LinkedIn)](https://www.linkedin.com/in/kavidu-hirushan-78968b380)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-Kavidu_Hirushan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavidu-hirushan-78968b380)
